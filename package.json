@@ -10,7 +10,7 @@
     "good": "6.6.0",
     "good-console": "5.3.1",
     "good-file": "5.1.2",
-    "handlebars": "^4.0.11",
+    "handlebars": "^4.7.9",
     "hapi": "^16.6.2",
     "hapi-auth-jwt2": "^7.3.0",
     "hapi-auto-routes": "^1.1.0",
