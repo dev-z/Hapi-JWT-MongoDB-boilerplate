@@ -22,7 +22,7 @@
     "moment": "^2.20.1",
     "mongodb": "^3.0.1",
     "mongoload": "^0.1.0",
-    "mongoose": "^4.11.5",
+    "mongoose": "^6.13.9",
     "mongoose-timestamp": "^0.6.0",
     "vision": "^4.1.1"
   },
