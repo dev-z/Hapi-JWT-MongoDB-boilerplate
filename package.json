@@ -3,7 +3,7 @@
   "version": "0.0.1",
   "main": "server.js",
   "dependencies": {
-    "bcrypt": "^1.0.3",
+    "bcrypt": "^6.0.0",
     "boom": "^7.1.1",
     "config": "^1.19.0",
     "dotenv": "^4.0.0",
